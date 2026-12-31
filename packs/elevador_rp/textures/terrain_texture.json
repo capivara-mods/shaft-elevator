@@ -1,0 +1,18 @@
+{
+  "resource_pack_name": "elevador",
+  "texture_name": "atlas.terrain",
+  "texture_data": {
+    "elev_painel_frente": {
+      "textures": "textures/blocks/elev_painel_frente"
+    },
+    "elev_painel_lado": {
+      "textures": "textures/blocks/elev_painel_lado"
+    },
+    "elev_piso_topo": {
+      "textures": "textures/blocks/elev_piso_topo"
+    },
+    "elev_piso_lado": {
+      "textures": "textures/blocks/elev_piso_lado"
+    }
+  }
+}

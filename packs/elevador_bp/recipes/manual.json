@@ -1,0 +1,28 @@
+{
+ "format_version": "1.21.10",
+ "minecraft:recipe_shapeless": {
+  "description": {
+   "identifier": "elev:manual"
+  },
+  "tags": [
+   "crafting_table"
+  ],
+  "unlock": [
+   {
+    "item": "minecraft:book"
+   }
+  ],
+  "ingredients": [
+   {
+    "item": "minecraft:book"
+   },
+   {
+    "item": "elev:piso"
+   }
+  ],
+  "result": {
+   "item": "elev:manual",
+   "count": 1
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "resource_pack_name": "elevador",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "elev_manual": { "textures": "textures/items/elev_manual" }
+  }
+}

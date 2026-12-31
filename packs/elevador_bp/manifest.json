@@ -1,0 +1,64 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "pack.name",
+    "description": "pack.description",
+    "uuid": "1ab6b5f7-52d9-4e3e-bf1a-d7b70d924da4",
+    "version": [
+      1,
+      3,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      90
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "066bde1b-f5f8-40cc-847f-33cff95eb365",
+      "version": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "cad1baf1-0485-471d-85e7-6ded169df7aa",
+      "version": [
+        1,
+        3,
+        1
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "24675780-b5a4-4212-996a-cab50ac6cf39",
+      "version": [
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.11.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Adriano Rodrigues"
+    ],
+    "license": "All Rights Reserved"
+  }
+}

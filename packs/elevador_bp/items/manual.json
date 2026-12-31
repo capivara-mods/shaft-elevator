@@ -1,0 +1,23 @@
+{
+ "format_version": "1.21.90",
+ "minecraft:item": {
+  "description": {
+   "identifier": "elev:manual",
+   "menu_category": {
+    "category": "items"
+   }
+  },
+  "components": {
+   "minecraft:icon": "elev_manual",
+   "minecraft:display_name": {
+    "value": "elev.guia.item"
+   },
+   "minecraft:max_stack_size": 1,
+   "minecraft:use_modifiers": {
+    "use_duration": 0.1,
+    "movement_modifier": 1.0
+   },
+   "elev:manual": {}
+  }
+ }
+}

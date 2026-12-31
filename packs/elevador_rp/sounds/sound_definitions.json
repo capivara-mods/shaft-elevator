@@ -1,0 +1,7 @@
+{
+  "format_version": "1.20.20",
+  "sound_definitions": {
+    "elev.motor": { "category": "block", "sounds": [{ "name": "sounds/elev/motor" }] },
+    "elev.ding": { "category": "block", "sounds": [{ "name": "sounds/elev/ding" }] }
+  }
+}

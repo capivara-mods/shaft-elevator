@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:block": {
+    "description": {
+      "identifier": "elev:piso",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "elev_piso_lado",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "elev_piso_topo",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "elev_piso_topo",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      }
+    }
+  }
+}
